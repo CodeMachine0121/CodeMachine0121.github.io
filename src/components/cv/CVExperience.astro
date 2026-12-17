@@ -13,7 +13,7 @@ interface Props {
 }
 const { items, lang = 'en', title } = Astro.props;
 const heading = title ?? (lang === 'zh' ? '工作經驗' : 'Experience');
-const stackLabel = lang === 'zh' ? '技術棧' : 'Stack';
+const stackLabel = lang === 'zh' ? '使用框架' : 'Stack';
 ---
 
 <CVSection title={heading}>

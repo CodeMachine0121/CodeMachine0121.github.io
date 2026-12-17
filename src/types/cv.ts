@@ -55,6 +55,8 @@ export interface EducationItem {
 
 export interface ProjectItem {
   title: LocalizedText;
+  /** One-line description shown under the title. */
+  details?: LocalizedText;
   achievements?: Achievement[];
   type: LocalizedText;
   link: string;

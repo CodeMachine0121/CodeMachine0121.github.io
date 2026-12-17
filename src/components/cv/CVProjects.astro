@@ -38,6 +38,9 @@ const visibleItems = items.filter(p => p.title.en);
               {getLocalizedText(item.type, lang)}
             </span>
           </div>
+          {item.details && (
+            <p class="cv-entry__details">{getLocalizedText(item.details, lang)}</p>
+          )}
           {item.achievements && item.achievements.length > 0 && (
             <CVAchievements items={item.achievements} lang={lang} />
           )}
