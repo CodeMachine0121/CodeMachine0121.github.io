@@ -70,13 +70,12 @@
         "zh": "DevOps"
       },
       "items": [
-        "Kubernetes (CKAD)",
+        "Kubernetes",
         "Docker",
-        "Docker Swarm",
+        "Google",
+        "Oracle",
         "Azure",
-        "Oracle Cloud (OCP)",
-        "Azure DevOps CI/CD",
-        "GitHub CI/CD",
+        "GitHub",
         "ArgoCD"
       ]
     },
